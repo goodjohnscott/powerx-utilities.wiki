@@ -13,9 +13,9 @@ If you ever wanted to copy a SharePoint list form that was customized with Power
 ![Screenshot of the list settings link in SharePoint.](assets/list-settings.png)
 
 4. Copy the following information about this list in a text editor (_you will need these values later_):
-  1. Id (from the URL _make sure to not include the %7B and %7D_)
-  2. Name
-  3. Web address
+    1. Id (from the URL _make sure to not include the %7B and %7D_)
+    2. Name
+    3. Web address
 
 ![Screenshot of the list properties in SharePoint.](assets/list-properties.png)
 
@@ -32,10 +32,10 @@ If you ever wanted to copy a SharePoint list form that was customized with Power
 ![Screenshot of the form settings link in SharePoint.](assets/export-package-button.png)
 
 8. On this page:
-  1. Specify a **Name** for the package
-  2. Click on the **Update** link under **IMPORT SETUP** and change from **Update** to **Create as new**
-  3. Click on the wrench under **ACTION** and change from **Update** to **Create as new**
-  4. Click on the export button
+    1. Specify a **Name** for the package
+    2. Click on the **Update** link under **IMPORT SETUP** and change from **Update** to **Create as new**
+    3. Click on the wrench under **ACTION** and change from **Update** to **Create as new**
+    4. Click on the export button
 
 ![Screenshot of the export package screen.](assets/export-package.png)
 
@@ -48,23 +48,23 @@ If you ever wanted to copy a SharePoint list form that was customized with Power
 ![Screenshot of the list settings link in SharePoint.](assets/list-settings.png)
 
 11. Copy the following information about this list in a text editor (_you will need these values later_)
-  1. Id (from the URL _*_make sure to not include the %7B and %7D_)
-  2. Name
-  3. Web address
+    1. Id (from the URL _*_make sure to not include the %7B and %7D_)
+    2. Name
+    3. Web address
 
 ![Screenshot of the list properties in SharePoint.](assets/list-properties.png)
 
 12. Download Copy-SPListForm.ps1(https://github.com/goodjohnscott/powerx-utilities/raw/main/copy-sharepoint-list-form/Copy-SPListForm.ps1) to the folder created in step 1.  **NOTE:** If your browser didn't prompt you for a file location, you will need to manually move it from downloads to the folder created in step 1.
 
 13. Open Move-SPForm.ps1 in a text editor and modify the following lines.
-  1. Line 2 with the Id of the list you want to move the customized form from (from step 4.i).
-  2. Line 3 with the name of the list you want to move the customized form from (from step 4.ii).
-  3. Line 4 with the web addres of the list you want to move the customized form from (from step 4.iii).
-  4. Line 7 with the Id of the list you want to move the customized form to (from step 11.i).
-  5. Line 8 with the name of the list you want to move the customized form to (from step 11.ii).
-  6. Line 9 with the web address of the list you want to move the customized form to (from step 11.iii).
-  7. Line 12 with the name of the downloaded package (step 7).
-  8. Line 15 with the name of the new package to create (step 8).
+    1. Line 2 with the Id of the list you want to move the customized form from (from step 4.i).
+    2. Line 3 with the name of the list you want to move the customized form from (from step 4.ii).
+    3. Line 4 with the web addres of the list you want to move the customized form from (from step 4.iii).
+    4. Line 7 with the Id of the list you want to move the customized form to (from step 11.i).
+    5. Line 8 with the name of the list you want to move the customized form to (from step 11.ii).
+    6. Line 9 with the web address of the list you want to move the customized form to (from step 11.iii).
+    7. Line 12 with the name of the downloaded package (step 7).
+    8. Line 15 with the name of the new package to create (step 8).
 
 14. Open PowerShell and navigate and change the working path to the folder created in step 1.
 
